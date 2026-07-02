@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>📊 Dashboard</h2>
+      <button class="add-task">➕ Add Task</button>
+      <input type="text" class="search" placeholder="🔍 Search tasks..." />
+
+      <div class="nav-section">
+        <div class="nav-item active">📅 Today</div>
+        <div class="nav-item">📆 Upcoming</div>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-item">🏷 Filters & Labels</div>
+      </div>
+
+      <div class="projects-title">My Projects</div>
+      <div class="nav-section projects">
+        <div class="nav-item">🧘 Fitness</div>
+        <div class="nav-item">🍞 Groceries</div>
+        <div class="nav-item">🦷 Appointments</div>
+        <div class="nav-item">🆕 New Brand</div>
+        <div class="nav-item">🌐 Website Update</div>
+      </div>
+
+      <button class="logout-btn" onclick="logout()">🚪 Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <section class="calendar-container">
+        <div class="calendar-header">
+          <button id="prevMonth">⬅️</button>
+          <h2 id="monthYear"></h2>
+          <button id="nextMonth">➡️</button>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </section>
+
+      <section class="create-task">
+        <h2>📝 Create Task</h2>
+        <input type="text" id="taskName" placeholder="Task Name" />
+        <textarea id="taskDescription" placeholder="Task Description..."></textarea>
+        <button id="createTaskBtn">Create Task</button>
+      </section>
+    </main>
+  </div>
+
+  <section class="calendar-container">
+  <div class="calendar-header">
+    <button id="prevMonth">⬅️</button>
+    <h2 id="monthYear"></h2>
+    <button id="nextMonth">➡️</button>
+  </div>
+
+  <div class="calendar-weekdays">
+    <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+  </div>
+
+  <div class="calendar-grid" id="calendarGrid"></div>
+</section>
+
+ <div id="taskModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2>📝 Create Task</h2>
+    <input type="text" id="taskName" placeholder="Task Name" />
+    <textarea id="taskDescription" placeholder="Task Description..."></textarea>
+    <input type="date" id="taskDate" />
+    <button id="createTaskBtn">Create Task</button>
+  </div>
+</div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
